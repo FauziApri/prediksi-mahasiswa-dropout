@@ -1,0 +1,35 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Build Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Streamlit Secrets (Kredensial / API Key)
+.streamlit/secrets.toml
+
+# Editor & IDE
+.vscode/
+.idea/
+
+# Sistem Operasi (Windows & macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# File Sementara Microsoft Office
+~$*.docx
+~$*.pptx
+~$*.xlsx
